@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f4ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efece3;
+  --bg-hover: #eae6db;
+  --border-subtle: #e4dfd3;
+  --border-strong: #cfc8b8;
+  --text-primary: #1a1916;
+  --text-secondary: #5a564c;
+  --text-muted: #8a8477;
+  --accent: #b84a27;
+  --accent-hover: #9f3d1e;
+  --accent-soft: #f9ebe5;
+  --pine: #246353;
+  --pine-soft: #e6f2ee;
+  --amber: #a87514;
+  --amber-soft: #f9f1dc;
+  --shadow-card: 0 1px 2px rgba(26, 25, 22, 0.04), 0 4px 12px rgba(26, 25, 22, 0.03);
+  --shadow-float: 0 12px 32px rgba(26, 25, 22, 0.12), 0 2px 6px rgba(26, 25, 22, 0.06);
+}
+
+.dark {
+  --bg-canvas: #121210;
+  --bg-surface: #1b1a17;
+  --bg-subtle: #24231e;
+  --bg-hover: #2d2b25;
+  --border-subtle: #2e2c26;
+  --border-strong: #434038;
+  --text-primary: #f1eee6;
+  --text-secondary: #b5afa2;
+  --text-muted: #7c766a;
+  --accent: #df6d47;
+  --accent-hover: #ec7e59;
+  --accent-soft: rgba(223, 109, 71, 0.16);
+  --pine: #4db096;
+  --pine-soft: rgba(77, 176, 150, 0.15);
+  --amber: #e3b24f;
+  --amber-soft: rgba(227, 178, 79, 0.15);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: "Newsreader", "Noto Serif SC", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Editorial Markdown Prose Styling */
+.rf-prose {
+  color: var(--text-primary);
+  line-height: 1.85;
+  font-size: 15.5px;
+}
+
+.rf-prose h1 {
+  font-family: "Newsreader", "Noto Sans SC", Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.32;
+  margin: 0 0 1.25rem;
+  letter-spacing: -0.015em;
+}
+
+.rf-prose h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 2rem 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-subtle);
+  scroll-margin-top: 24px;
+}
+
+.rf-prose h3 {
+  font-size: 1.06rem;
+  font-weight: 600;
+  margin: 1.4rem 0 0.6rem;
+  color: var(--text-primary);
+  scroll-margin-top: 24px;
+}
+
+.rf-prose p {
+  margin: 0.85rem 0;
+}
+
+.rf-prose ul,
+.rf-prose ol {
+  margin: 0.85rem 0;
+  padding-left: 1.5rem;
+}
+
+.rf-prose ul {
+  list-style-type: disc;
+}
+
+.rf-prose ol {
+  list-style-type: decimal;
+}
+
+.rf-prose li {
+  margin: 0.35rem 0;
+}
+
+.rf-prose blockquote {
+  margin: 1.15rem 0;
+  padding: 0.75rem 1.1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--bg-subtle);
+  border-radius: 0 8px 8px 0;
+  color: var(--text-secondary);
+}
+
+.rf-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 14px;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+}
+
+.rf-prose th {
+  background: var(--bg-subtle);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.rf-prose td {
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.rf-prose tr:last-child td {
+  border-bottom: none;
+}
+
+.rf-prose code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.88em;
+  background: var(--bg-subtle);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  color: var(--accent);
+}
+
+.rf-prose pre {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  margin: 1.1rem 0;
+}
+
+.rf-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.rf-prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rf-prose hr {
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  margin: 1.75rem 0;
+}
+
+.rf-prose strong {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
